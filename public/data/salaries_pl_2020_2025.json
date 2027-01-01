@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "version": "2026-03-audited",
+    "warning_units": "Nie wolno uśredniać danych GUS/ELA (brutto, rejestry UoP) z danymi Builder/PIIB (netto, ankiety UoP+B2B z ucięciem >20000 zł jako 20000 zł).",
+    "piib_subset_note": "Raport PIIB 2026 (n=3306, wyłącznie uprawnieni) stanowi ścisły podzbiór (66,0%) badania Builder 03/2026 (n=5012, koniec 2025 r.).",
+    "audit_corrections": [
+      "Builder 03/2026 Tab. 17: przeliczono poprawną dynamikę (2025-2024)/2024 (w PDF użyto błędnego mianownika 2025).",
+      "Builder 03/2026 Tab. 10 (WKO): użyto realnych liczebności kolumn n=122 [3,13,24,47,30,5] zamiast błędnej sumy wag 112% dzielonej przez 110.",
+      "Builder 03/2026 Tab. 9 (PKO 1-2 lata) & Tab. 13 (BH <1 rok): skorygowano literówki (10%->100%, +5%->+50%).",
+      "Geotechnika (BG): brak danych w edycji Builder 03/2026 za 2025 r. — nie ekstrapolować."
+    ],
+    "sources": [
+      "K. Kaczorek, Builder Science 2022 (DOI 10.5604/01.3001.0015.6935, n=5196, dane 2020-2021)",
+      "K. Kaczorek, Builder Science 2023 (DOI 10.5604/01.3001.0016.2678, n=5023, dane 2021-2022)",
+      "K. Kaczorek, Builder Science 2025 (DOI 10.5604/01.3001.0055.0492, n=5529, dane 2023-2024)",
+      "K. Kaczorek, Builder Science 03/2026 (DOI 10.5604/01.3001.0055.6385, n=5012, dane 2024-2025)",
+      "PIIB, Wynagrodzenia inżynierów budownictwa w Polsce 2024/2025 (marzec 2026, n=3306, uprawnieni) + PIIB 2023 (n=10764)",
+      "GUS BSW X 2024 (pub. 2026-02-10), GUS Rozkład wynagrodzeń VI 2026 (PKD 2025), GUS Sektor przedsiębiorstw 2024-2026",
+      "ELA ela.nauka.gov.pl (ZUS, Budownictwo I st., roczniki 2023-2024)"
+    ]
+  },
+  "specializations_unified_net_pln": [
+    {
+      "code": "WKO", "name": "Kolejowe — Wykonawstwo", "domain": "Kolej", "role": "Wykonawstwo",
+      "n_2025": 122, "low_sample": true,
+      "series_all_mean": {"2020": 5823.98, "2021": 5901.38, "2022": 7456.38, "2023_est": 9190, "2024_est": 9597, "2025": 11069.67},
+      "series_note": "2020-2022: cała branża kolejowa łącznie; 2023-2024: szacowane wstecznie z Tab. 15/16",
+      "yoy_2025_tab15_pct": 15.34,
+      "exp_2025_all": {"<1": 4750.00, "1-2": 6673.08, "2-5": 10312.50, "5-10": 10510.64, "10-20": 14791.67, "20+": 12850.00},
+      "prob_10_20_2025": {"ge11k": 76.7, "ge15k": 53.3, "gt20k": 13.3},
+      "piib_licensed": {"y2023": 9668.65, "y2025": null}
+    },
+    {
+      "code": "WE", "name": "Elektryczne — Wykonawstwo", "domain": "Elektryka", "role": "Wykonawstwo",
+      "n_2025": 196, "low_sample": true,
+      "series_all_mean": {"2020": 5534.09, "2021": 6546.18, "2022": 7799.48, "2023_est": 9201, "2024_est": 11123, "2025": 10915.86},
+      "series_note": "2020-2022: cała branża elektryczna łącznie",
+      "yoy_2025_tab15_pct": -1.86,
+      "exp_2025_all": {"<1": 5750.00, "1-2": 7479.17, "2-5": 10445.95, "5-10": 10912.70, "10-20": 12257.25, "20+": 10555.56},
+      "prob_10_20_2025": {"ge11k": 52.2, "ge15k": 21.7, "gt20k": 7.2},
+      "piib_licensed": {"y2023": null, "y2025": null}
+    },
+    {
+      "code": "WM", "name": "Mostowe — Wykonawstwo", "domain": "Mosty", "role": "Wykonawstwo",
+      "n_2025": 107, "low_sample": true,
+      "series_all_mean": {"2020": 4437.50, "2021": 6224.54, "2022": 8070.65, "2023_est": 9313, "2024_est": 10123, "2025": 9922.74},
+      "yoy_2025_tab15_pct": -1.98,
+      "exp_2025_all": {"<1": 4678.57, "1-2": 7750.00, "2-5": 7200.00, "5-10": 11391.67, "10-20": 12301.72, "20+": 13600.00},
+      "prob_10_20_2025": {"ge11k": 55.2, "ge15k": 20.7, "gt20k": 17.2},
+      "piib_licensed": {"y2023": 9860.27, "y2025": null}
+    },
+    {
+      "code": "WK", "name": "Kubaturowe — Wykonawstwo", "domain": "Kubatura", "role": "Wykonawstwo",
+      "n_2025": 1992, "low_sample": false,
+      "series_all_mean": {"2020": 5462.89, "2021": 6175.64, "2022": 7185.99, "2023_est": 8711, "2024_est": 9451, "2025": 9915.04},
+      "yoy_2025_tab15_pct": 4.91,
+      "exp_2025_all": {"<1": 5673.73, "1-2": 6572.01, "2-5": 8094.75, "5-10": 10641.94, "10-20": 12542.04, "20+": 11950.47},
+      "prob_10_20_2025": {"ge11k": 54.0, "ge15k": 25.1, "gt20k": 9.6},
+      "piib_licensed": {"n_2025": 1351, "y2023": 9259.11, "y2025": 11105.85, "implied_unlicensed_2025": 7405.24, "exp_2025": {"2-5": 8880.60, "5-10": 10945.79, "10-20": 12531.99, "20+": 11919.90}}
+    },
+    {
+      "code": "BH", "name": "Hydrotechnika (łącznie)", "domain": "Hydrotechnika", "role": "Łącznie",
+      "n_2025": 83, "low_sample": true,
+      "series_all_mean": {"2020": null, "2021": null, "2022": null, "2023_est": 8828, "2024_est": 9341, "2025": 9670.75},
+      "yoy_2025_tab15_pct": 3.53,
+      "exp_2025_all": {"<1": 5250.00, "1-2": 6607.14, "2-5": 7647.73, "5-10": 9670.45, "10-20": 11986.84, "20+": 13300.00},
+      "prob_10_20_2025": {"ge11k": 52.6, "ge15k": 15.8, "gt20k": 5.3},
+      "piib_licensed": {"y2023": null, "y2025": null}
+    },
+    {
+      "code": "BT", "name": "Teletechnika (łącznie)", "domain": "Teletechnika", "role": "Łącznie",
+      "n_2025": 42, "low_sample": true,
+      "series_all_mean": {"2020": null, "2021": null, "2022": null, "2023_est": null, "2024_est": 9643, "2025": 9635.35},
+      "yoy_2025_tab15_pct": -0.08,
+      "exp_2025_all": {"<1": 4250.00, "1-2": 7250.00, "2-5": 7250.00, "5-10": 9683.33, "10-20": 11090.91, "20+": 10607.14},
+      "prob_10_20_2025": {"ge11k": 45.5, "ge15k": 18.2, "gt20k": 0.0},
+      "piib_licensed": {"y2023": null, "y2025": null}
+    },
+    {
+      "code": "PE", "name": "Elektryczne — Projektowanie", "domain": "Elektryka", "role": "Projektowanie",
+      "n_2025": 138, "low_sample": true,
+      "series_all_mean": {"2020": null, "2021": null, "2022": null, "2023_est": 8396, "2024_est": 9067, "2025": 9489.79},
+      "yoy_2025_tab15_pct": 4.66,
+      "exp_2025_all": {"<1": 6250.00, "1-2": 5750.00, "2-5": 7091.67, "5-10": 10345.45, "10-20": 11081.08, "20+": 8527.78},
+      "prob_10_20_2025": {"ge11k": 35.1, "ge15k": 18.9, "gt20k": 10.8},
+      "piib_licensed": {"y2023": null, "y2025": null}
+    },
+    {
+      "code": "WD", "name": "Drogowe — Wykonawstwo", "domain": "Drogi", "role": "Wykonawstwo",
+      "n_2025": 353, "low_sample": false,
+      "series_all_mean": {"2020": 5006.68, "2021": 5931.74, "2022": 7506.92, "2023_est": 8783, "2024_est": 9109, "2025": 9320.89},
+      "yoy_2025_tab15_pct": 2.33,
+      "exp_2025_all": {"<1": 4850.00, "1-2": 6014.71, "2-5": 7393.26, "5-10": 9941.81, "10-20": 10938.83, "20+": 11111.11},
+      "prob_10_20_2025": {"ge11k": 37.2, "ge15k": 13.8, "gt20k": 3.2},
+      "piib_licensed": {"n_2025": 250, "y2023": 9244.22, "y2025": 10178.00, "implied_unlicensed_2025": 7240.53, "exp_2025": {"2-5": 8000.00, "5-10": 10306.70, "10-20": 10948.17, "20+": 11038.46}}
+    },
+    {
+      "code": "PKO", "name": "Kolejowe — Projektowanie", "domain": "Kolej", "role": "Projektowanie",
+      "n_2025": 69, "low_sample": true,
+      "series_all_mean": {"2020": null, "2021": null, "2022": null, "2023_est": 8525, "2024_est": 8813, "2025": 9213.07},
+      "yoy_2025_tab15_pct": 4.54,
+      "exp_2025_all": {"<1": 5250.00, "1-2": 5750.00, "2-5": 6022.73, "5-10": 10185.71, "10-20": 10277.78, "20+": null},
+      "prob_10_20_2025": {"ge11k": 22.2, "ge15k": 0.0, "gt20k": 0.0},
+      "piib_licensed": {"y2023": null, "y2025": null}
+    },
+    {
+      "code": "WS", "name": "Sanitarne — Wykonawstwo", "domain": "Sanitarne", "role": "Wykonawstwo",
+      "n_2025": 390, "low_sample": false,
+      "series_all_mean": {"2020": 5324.36, "2021": 5999.55, "2022": 6783.47, "2023_est": 8115, "2024_est": 8980, "2025": 9177.96},
+      "yoy_2025_tab15_pct": 2.21,
+      "exp_2025_all": {"<1": 5375.00, "1-2": 6921.05, "2-5": 7618.13, "5-10": 9251.64, "10-20": 10693.63, "20+": 10625.00},
+      "prob_10_20_2025": {"ge11k": 34.3, "ge15k": 11.8, "gt20k": 2.9},
+      "piib_licensed": {"n_2025": 281, "y2023": 8490.60, "y2025": 9995.55, "implied_unlicensed_2025": 7070.23, "exp_2025": {"2-5": 8654.76, "5-10": 9582.00, "10-20": 10994.62, "20+": 10714.29}}
+    },
+    {
+      "code": "PD", "name": "Drogowe — Projektowanie", "domain": "Drogi", "role": "Projektowanie",
+      "n_2025": 221, "low_sample": false,
+      "series_all_mean": {"2020": 4633.18, "2021": 5222.70, "2022": 5826.70, "2023_est": 7429, "2024_est": 7952, "2025": 8461.79},
+      "yoy_2025_tab15_pct": 6.41,
+      "exp_2025_all": {"<1": 5000.00, "1-2": 5000.00, "2-5": 6450.00, "5-10": 8219.18, "10-20": 10351.69, "20+": 11962.50},
+      "prob_10_20_2025": {"ge11k": 33.9, "ge15k": 10.2, "gt20k": 3.4},
+      "piib_licensed": {"n_2025": 125, "low_sample": true, "y2023": 8367.54, "y2025": 10234.00, "implied_unlicensed_2025": 6154.22, "exp_2025": {"2-5": 8458.33, "5-10": 9220.24, "10-20": 10808.82, "20+": 11962.50}}
+    },
+    {
+      "code": "PM", "name": "Mostowe — Projektowanie", "domain": "Mosty", "role": "Projektowanie",
+      "n_2025": 135, "low_sample": true,
+      "series_all_mean": {"2020": 4422.04, "2021": 4939.44, "2022": 5660.71, "2023_est": 7347, "2024_est": 7481, "2025": 8326.31},
+      "yoy_2025_tab15_pct": 11.30,
+      "exp_2025_all": {"<1": 5250.00, "1-2": 5750.00, "2-5": 7047.30, "5-10": 8127.91, "10-20": 10364.86, "20+": 15916.67},
+      "prob_10_20_2025": {"ge11k": 29.7, "ge15k": 5.4, "gt20k": 2.7},
+      "piib_licensed": {"y2023": null, "y2025": null}
+    },
+    {
+      "code": "PK", "name": "Kubaturowe — Projektowanie", "domain": "Kubatura", "role": "Projektowanie",
+      "n_2025": 697, "low_sample": false,
+      "series_all_mean": {"2020": 4237.72, "2021": 5155.32, "2022": 5577.30, "2023_est": 7276, "2024_est": 7677, "2025": 8275.97},
+      "yoy_2025_tab15_pct": 7.80,
+      "exp_2025_all": {"<1": 4906.25, "1-2": 5837.72, "2-5": 6700.00, "5-10": 8206.52, "10-20": 10295.16, "20+": 10206.90},
+      "prob_10_20_2025": {"ge11k": 33.5, "ge15k": 12.3, "gt20k": 7.1},
+      "piib_licensed": {"n_2025": 343, "y2023": 8206.80, "y2025": 9698.98, "implied_unlicensed_2025": 6897.18, "exp_2025": {"2-5": 6916.67, "5-10": 8973.51, "10-20": 10786.89, "20+": 10216.35}}
+    },
+    {
+      "code": "PS", "name": "Sanitarne — Projektowanie", "domain": "Sanitarne", "role": "Projektowanie",
+      "n_2025": 263, "low_sample": false,
+      "series_all_mean": {"2020": 4714.02, "2021": 5396.25, "2022": 5967.63, "2023_est": 7023, "2024_est": 8037, "2025": 8268.99},
+      "yoy_2025_tab15_pct": 2.89,
+      "exp_2025_all": {"<1": 2750.00, "1-2": 6392.86, "2-5": 6687.50, "5-10": 8002.29, "10-20": 9217.74, "20+": 10019.23},
+      "prob_10_20_2025": {"ge11k": 21.5, "ge15k": 9.7, "gt20k": 5.4},
+      "piib_licensed": {"n_2025": 176, "low_sample": true, "y2023": 7661.52, "y2025": 9014.20, "implied_unlicensed_2025": 6761.44, "exp_2025": {"2-5": 8519.23, "5-10": 8625.00, "10-20": 9404.32, "20+": 9187.50}}
+    },
+    {
+      "code": "BG", "name": "Geotechnika (brak danych 2025!)", "domain": "Geotechnika", "role": "Łącznie",
+      "n_2025": null, "n_2024": 115, "low_sample": true,
+      "series_all_mean": {"2020": 5590.16, "2021": 6090.12, "2022": 7377.82, "2023_est": null, "2024_est": null, "2025": null},
+      "exp_2024_all": {"<1": 5107.14, "1-2": 5950.00, "2-5": 7614.29, "5-10": 10385.14, "10-20": 13588.24, "20+": 10562.50},
+      "piib_licensed": {"y2023": 10180.67, "y2025": null},
+      "note": "Pominięta w edycji Builder 03/2026 za 2025 r.; historycznie #1 wśród uprawnionych w 2023 i najwyższe 10-20 lat w 2024."
+    }
+  ],
+  "overall_2025_net_pln": {
+    "all_engineers": {"n": 5012, "mean": 9468.00, "women_mean": 7899.56, "men_mean": 10125.89},
+    "licensed_piib": {"n": 3306, "mean": 10683.98, "women_mean": 8933.57, "men_mean": 11268.87},
+    "implied_unlicensed": {"n": 1706, "mean": 7111.67},
+    "working_time_all": [
+      {"mode": "Poniżej pół etatu", "share_pct": 1.30, "mean_2025": 8750.00, "piib_2025": 9549.02},
+      {"mode": "Niepełny etat", "share_pct": 2.33, "mean_2025": 7814.10, "piib_2025": 9213.33},
+      {"mode": "8-16 bez nadgodzin", "share_pct": 45.97, "mean_2025": 8702.80, "piib_2025": 9882.59},
+      {"mode": "8-16 + nadgodziny", "share_pct": 31.88, "mean_2025": 9861.86, "piib_2025": 11031.88},
+      {"mode": "7-17 + nadgodziny", "share_pct": 11.59, "mean_2025": 10720.31, "piib_2025": 11691.78},
+      {"mode": "Ciągła delegacja", "share_pct": 3.95, "mean_2025": 11214.65, "piib_2025": 12414.34},
+      {"mode": "7-17 + nadg. + soboty", "share_pct": 2.97, "mean_2025": 11484.90, "piib_2025": 12448.72}
+    ],
+    "city_size_all_audited": [
+      {"band": "<10 tys.", "y2024": 8658.96, "y2025": 9044.03, "yoy_correct_pct": 4.45, "piib_2025": 9976.50},
+      {"band": "10-25 tys.", "y2024": 8723.58, "y2025": 8929.13, "yoy_correct_pct": 2.36, "piib_2025": 10213.24},
+      {"band": "25-50 tys.", "y2024": 8795.38, "y2025": 9636.52, "yoy_correct_pct": 9.56, "piib_2025": 10483.94},
+      {"band": "50-100 tys.", "y2024": 9626.69, "y2025": 9217.67, "yoy_correct_pct": -4.25, "piib_2025": 10011.67},
+      {"band": "100-250 tys.", "y2024": 8626.25, "y2025": 9133.29, "yoy_correct_pct": 5.88, "piib_2025": 10221.14},
+      {"band": "250-500 tys.", "y2024": 8901.15, "y2025": 9337.18, "yoy_correct_pct": 4.90, "piib_2025": 10603.80},
+      {"band": "500-1000 tys.", "y2024": 8883.44, "y2025": 9402.88, "yoy_correct_pct": 5.85, "piib_2025": 10675.43},
+      {"band": "Warszawa (>1 mln)", "y2024": 9716.20, "y2025": 10177.05, "yoy_correct_pct": 4.74, "piib_2025": 11886.48}
+    ]
+  },
+  "macro_official_gross_pln": {
+    "gus_bsw_2024_10": [
+      {"code": "215", "name": "Inżynierowie elektrotechnologii", "median": 11478.26, "d1": 7000.00, "d7": 14170.95, "d9": 20381.31},
+      {"code": "214", "name": "Inżynierowie (bez elektrotechnologii, m.in. 2142)", "mean": 10918.02, "median": 9728.22, "d1": 6015.00, "d7": 12083.70, "d9": 17110.00},
+      {"code": "216", "name": "Architekci, geodeci i projektanci", "median": 7801.75},
+      {"code": "ALL", "name": "Ogół zawodów w Polsce (BSW X 2024)", "median": 7404.69}
+    ],
+    "gus_pkd2025_2026_06_medians": [
+      {"pkd": "42", "name": "Inżynieria lądowa i wodna", "median": 7461},
+      {"pkd": "F", "name": "Budownictwo ogółem (śr. 7656 zł)", "median": 5306},
+      {"pkd": "41", "name": "Wznoszenie budynków", "median": 4910},
+      {"pkd": "43", "name": "Roboty specjalistyczne", "median": 4808}
+    ],
+    "ela_graduates_budownictwo_1st_deg_median_gross": 5373
+  }
+}
