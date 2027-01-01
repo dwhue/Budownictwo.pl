@@ -195,13 +195,13 @@ export function TrendAndRankingSection({
         const isEst = i === 3 || i === 4;
         return {
           value: v,
-          symbol: isEst ? 'emptyCircle' : 'circle',
-          symbolSize: isEst ? 7 : 7,
+          symbol: 'circle',
+          symbolSize: isEst ? 7.5 : 6.5,
           itemStyle: isEst
             ? {
                 color: echartsTheme.cardBg,
                 borderColor: color,
-                borderWidth: 2,
+                borderWidth: 2.2,
               }
             : { color },
         };

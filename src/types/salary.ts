@@ -57,7 +57,7 @@ export interface Specialization {
   n_2025: number | null;
   n_2024?: number;
   low_sample: boolean;
-  series_all_mean: Record<SeriesYearKey, number | null>;
+  series_all_mean: Record<string, number | null>;
   series_note?: string;
   yoy_2025_tab15_pct?: number;
   exp_2025_all?: Record<ExperienceKey, number | null>;

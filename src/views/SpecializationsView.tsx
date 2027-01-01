@@ -7,6 +7,7 @@ import type {
 import { BellCurveSection } from '../components/BellCurveSection';
 import { CareerCurveSection } from '../components/CareerCurveSection';
 import { KpiBar } from '../components/KpiBar';
+import { MultiYearRankingSection } from '../components/MultiYearRankingSection';
 import { TrendAndRankingSection } from '../components/TrendAndRankingSection';
 
 interface SpecializationsViewProps {
@@ -97,6 +98,13 @@ export function SpecializationsView({
         visibleSpecs={visibleSpecs}
         selectedPrimaryCode={primaryCode}
         hideLowSample={hideLowSample}
+        onSelectSpec={handleSelectSpecFromTable}
+      />
+
+      <MultiYearRankingSection
+        allSpecs={allSpecs}
+        hideLowSample={hideLowSample}
+        selectedPrimaryCode={primaryCode}
         onSelectSpec={handleSelectSpecFromTable}
       />
     </div>
