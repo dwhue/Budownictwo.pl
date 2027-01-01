@@ -151,7 +151,7 @@
     {
       "code": "BG", "name": "Geotechnika (brak danych 2025!)", "domain": "Geotechnika", "role": "Łącznie",
       "n_2025": null, "n_2024": 115, "low_sample": true,
-      "series_all_mean": {"2020": 5590.16, "2021": 6090.12, "2022": 7377.82, "2023_est": null, "2024_est": null, "2025": null},
+      "series_all_mean": {"2020": 5590.16, "2021": 6090.12, "2022": 7377.82, "2023_est": 8733, "2024_est": 9163.32, "2025": null},
       "exp_2024_all": {"<1": 5107.14, "1-2": 5950.00, "2-5": 7614.29, "5-10": 10385.14, "10-20": 13588.24, "20+": 10562.50},
       "piib_licensed": {"y2023": 10180.67, "y2025": null},
       "note": "Pominięta w edycji Builder 03/2026 za 2025 r.; historycznie #1 wśród uprawnionych w 2023 i najwyższe 10-20 lat w 2024."
